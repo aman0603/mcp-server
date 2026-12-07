@@ -1,0 +1,50 @@
+{
+  "version": "1.1.0",
+  "datasets": {
+    "abstention.jsonl": {
+      "sha256": "91dd2ad49ac99cf086baee4f46e0086ef9c48d4579d6af1f2cd21089e4f93673",
+      "records": 10,
+      "description": "Answerable and unanswerable questions for abstention evaluation"
+    },
+    "citations.jsonl": {
+      "sha256": "cadcad0180e8855fd9c7ad2e2f21b338287f4e0bcf12669f553c4ee6e6e0c88f",
+      "records": 8,
+      "description": "Claim-level citation ground truth including unsupported claims"
+    },
+    "classification.jsonl": {
+      "sha256": "2b574baee4a56bada26d67126517c4f81c0a72d8f7f8a2ed7c255d4a66ad0593",
+      "records": 12,
+      "description": "Expected category labels for corpus documents"
+    },
+    "corpus.jsonl": {
+      "sha256": "e2c60debcc9127eec72b8524466cb3e1a0d765c85779eedfe4481496e7cb7331",
+      "records": 12,
+      "description": "Base enterprise document corpus for retrieval/NLP evaluation"
+    },
+    "duplicate_corpus.jsonl": {
+      "sha256": "d8f8d41590850858057053fa452175eba733219c29da6c4c875059486fe079a7",
+      "records": 10,
+      "description": "Corpus containing exact and near duplicate documents"
+    },
+    "duplicates.jsonl": {
+      "sha256": "b998002a98a7860f92798fb6dc8a88d8b713b24dbdf2255cbe5067fda97ae4ae",
+      "records": 10,
+      "description": "Labelled duplicate pairs with exact/near/none relations"
+    },
+    "rag_questions.jsonl": {
+      "sha256": "86824caed742283a733323535982b3fc98742e6424e302128a6f7688fdda711e",
+      "records": 5,
+      "description": "Grounded RAG questions with reference answers"
+    },
+    "retrieval.jsonl": {
+      "sha256": "ea5a9072eaeac4447020f9f845cefbb743a4219e6fb1d9905e714758f9a07411",
+      "records": 8,
+      "description": "Labelled retrieval queries with relevant documents"
+    },
+    "similarity.jsonl": {
+      "sha256": "5f1c81767136c576ca23994908a66fdd03a9a0de24e660614fbcff735b509366",
+      "records": 8,
+      "description": "Human similarity judgements for document pairs"
+    }
+  }
+}

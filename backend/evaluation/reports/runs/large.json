@@ -1,0 +1,407 @@
+{
+  "timestamp": "2026-12-07T17:54:07.750193+00:00",
+  "label": "large",
+  "config": {
+    "embedding_provider": "sentence-transformers",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "chunk_size": 800,
+    "chunk_overlap": 120,
+    "retrieval_mode": "hybrid",
+    "vector_weight": 0.65,
+    "bm25_weight": 0.35,
+    "rrf_k": 60,
+    "reranker": "none",
+    "top_k": 5,
+    "duplicate_threshold": 0.92,
+    "abstention_min_overlap": 0.0,
+    "min_cluster_size": 2,
+    "seed": 20240101,
+    "llm_provider": "none",
+    "openai_model": "gpt-4o-mini",
+    "dataset_version": "1.1.0"
+  },
+  "notes": "public benchmarks: SciFact/20NG/STS-B/SQuAD",
+  "retrieval": {
+    "k": 5,
+    "strategies": {
+      "keyword": {
+        "mode": "keyword",
+        "k": 5,
+        "num_cases": 150,
+        "precision_at_k": 0.1752,
+        "recall_at_k": 0.7944,
+        "f1_at_k": 0.2812,
+        "mrr": 0.7378,
+        "ndcg_at_k": 0.7392,
+        "hit_rate_at_k": 0.8133,
+        "failed_queries": [
+          "The amount of publicly available DNA data doubles every 10 years.",
+          "Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).",
+          "Suboptimal nutrition is not predictive of chronic disease",
+          "Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.",
+          "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+          "Mice without IFN-\u03b3 or its receptor are resistant to EAM induced with \u03b1-MyHC/CFA.",
+          "The genomic aberrations found in matasteses are very similar to those found in the primary tumor.",
+          "PPAR-RXRs are inhibited by PPAR ligands.",
+          "The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.",
+          "Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.",
+          "Activator-inhibitor pairs are provided dorsally by Admpchordin.",
+          "The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.",
+          "The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.",
+          "p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).",
+          "Obesity is determined solely by environmental factors.",
+          "The PPR MDA5 has two N-terminal CARD domains.",
+          "NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.",
+          "Cytosolic proteins bind to iron-responsive elements on mRNAs coding for DMT1. Cytosolic proteins bind to iron-responsive elements on mRNAs coding for proteins involved in iron uptake.",
+          "FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).",
+          "Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.",
+          "Transferred UCB T cells acquire a memory-like phenotype in recipients.",
+          "Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.",
+          "Hypertension is frequently observed in type 1 diabetes patients.",
+          "Ribosomopathies have a low degree of cell and tissue specific pathology.",
+          "Hematopoietic Stem Cell purification reaches purity rate of up to 50%.",
+          "Tumor necrosis factor alpha (TNF-\u03b1) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.",
+          "The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",
+          "0-dimensional biomaterials show inductive properties."
+        ]
+      },
+      "semantic": {
+        "mode": "semantic",
+        "k": 5,
+        "num_cases": 150,
+        "precision_at_k": 0.1993,
+        "recall_at_k": 0.8493,
+        "f1_at_k": 0.3116,
+        "mrr": 0.773,
+        "ndcg_at_k": 0.7843,
+        "hit_rate_at_k": 0.86,
+        "failed_queries": [
+          "The PRR MDA5 has a central DExD/H RNA helices domain.",
+          "Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).",
+          "Suboptimal nutrition is not predictive of chronic disease",
+          "Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.",
+          "N-terminal cleavage increases success identifying transcription start sites.",
+          "In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, less than ten percent of the cells with green florescent colocalize with cell proliferation markers.",
+          "DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.",
+          "The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.",
+          "The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.",
+          "Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.",
+          "The PPR MDA5 has two N-terminal CARD domains.",
+          "Arterioles have a larger lumen diameter than venules.",
+          "NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.",
+          "Venules have a thinner or absent smooth layer compared to arterioles.",
+          "Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.",
+          "Transferred UCB T cells acquire a memory-like phenotype in recipients.",
+          "Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.",
+          "Ivermectin is used to treat onchocerciasis.",
+          "Tumor necrosis factor alpha (TNF-\u03b1) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.",
+          "The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",
+          "Glycolysis is one of the primary glycometabolic pathways in cells."
+        ]
+      },
+      "hybrid": {
+        "mode": "hybrid",
+        "k": 5,
+        "num_cases": 150,
+        "precision_at_k": 0.198,
+        "recall_at_k": 0.8571,
+        "f1_at_k": 0.3125,
+        "mrr": 0.7928,
+        "ndcg_at_k": 0.7987,
+        "hit_rate_at_k": 0.8667,
+        "failed_queries": [
+          "Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).",
+          "Suboptimal nutrition is not predictive of chronic disease",
+          "Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.",
+          "N-terminal cleavage increases success identifying transcription start sites.",
+          "DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.",
+          "The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.",
+          "Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.",
+          "The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.",
+          "The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.",
+          "The PPR MDA5 has two N-terminal CARD domains.",
+          "NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.",
+          "FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).",
+          "Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.",
+          "Transferred UCB T cells acquire a memory-like phenotype in recipients.",
+          "Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.",
+          "Hypertension is frequently observed in type 1 diabetes patients.",
+          "Ivermectin is used to treat onchocerciasis.",
+          "Tumor necrosis factor alpha (TNF-\u03b1) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.",
+          "The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",
+          "0-dimensional biomaterials show inductive properties."
+        ]
+      }
+    },
+    "reranked": {
+      "num_cases": 150,
+      "mode": "hybrid",
+      "reranker": "none",
+      "precision_at_k": 0.2834,
+      "recall_at_k": 0.8288,
+      "f1_at_k": 0.4039,
+      "mrr": 0.7839,
+      "ndcg_at_k": 0.7841,
+      "hit_rate_at_k": 0.8533
+    }
+  },
+  "nlp": {
+    "similarity": {
+      "spearman_correlation": 0.8031,
+      "pearson_correlation": 0.8018,
+      "ndcg_at_k": 0.9622,
+      "precision_at_k": 1.0,
+      "num_pairs": 150.0
+    },
+    "classification": {
+      "accuracy": 0.8667,
+      "macro_precision": 0.8724,
+      "macro_recall": 0.8667,
+      "macro_f1": 0.8677,
+      "labels": [
+        "comp.graphics",
+        "rec.autos",
+        "rec.sport.hockey",
+        "sci.med",
+        "sci.space",
+        "talk.politics.guns"
+      ],
+      "confusion_matrix": [
+        [
+          72,
+          3,
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          67,
+          0,
+          0,
+          2,
+          10
+        ],
+        [
+          0,
+          0,
+          77,
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          2,
+          1,
+          68,
+          2,
+          4
+        ],
+        [
+          2,
+          5,
+          1,
+          0,
+          63,
+          9
+        ],
+        [
+          0,
+          1,
+          5,
+          1,
+          4,
+          69
+        ]
+      ],
+      "per_class": {
+        "comp.graphics": {
+          "precision": 0.9231,
+          "recall": 0.9,
+          "f1": 0.9114,
+          "support": 80
+        },
+        "rec.autos": {
+          "precision": 0.859,
+          "recall": 0.8375,
+          "f1": 0.8481,
+          "support": 80
+        },
+        "rec.sport.hockey": {
+          "precision": 0.9167,
+          "recall": 0.9625,
+          "f1": 0.939,
+          "support": 80
+        },
+        "sci.med": {
+          "precision": 0.9577,
+          "recall": 0.85,
+          "f1": 0.9007,
+          "support": 80
+        },
+        "sci.space": {
+          "precision": 0.8514,
+          "recall": 0.7875,
+          "f1": 0.8182,
+          "support": 80
+        },
+        "talk.politics.guns": {
+          "precision": 0.7263,
+          "recall": 0.8625,
+          "f1": 0.7886,
+          "support": 80
+        }
+      }
+    },
+    "clustering": {
+      "silhouette_score": 0.1701,
+      "davies_bouldin_index": 1.3482,
+      "adjusted_rand_index": 0.0189,
+      "normalized_mutual_info": 0.3435,
+      "noise_ratio": 0.3374,
+      "num_clusters": 420.0
+    },
+    "duplicates": {
+      "num_cases": 10,
+      "pair_precision": 0.1429,
+      "pair_recall": 0.8,
+      "pair_f1": 0.2424,
+      "relation_accuracy": 0.9,
+      "exact_match_recall": 1.0,
+      "true_positives": 4.0,
+      "false_positives": 24.0,
+      "false_negatives": 1.0,
+      "threshold": 0.92,
+      "failed_pairs": [
+        {
+          "pair": "DUP-04|DUP-05",
+          "expected": "near",
+          "predicted": "none"
+        }
+      ]
+    }
+  },
+  "rag": {
+    "num_cases": 150,
+    "faithfulness": 0.7428,
+    "answer_relevancy": 0.9557,
+    "context_precision": 0.2413,
+    "context_recall": 0.9667,
+    "citation_accuracy": 0.9987,
+    "hallucination_rate": 0.2572,
+    "failed_cases": [
+      {
+        "query": "Who provides the bill of quantities?",
+        "answer": "Mike warned us that the committee was going to suspend its rules and\ndiscuss a bill that hadn't made it onto the official list. [1] It seems a\ndelegation of students from Simon's Rock of Bard College "
+      },
+      {
+        "query": "Where is 97% of the population located?",
+        "answer": "In Italy, the population of Florence was reduced from 110\u2013120 thousand inhabitants in 1338 down to 50 thousand in 1351. [1] At least 60% of the population of Hamburg and Bremen perished, and a similar"
+      },
+      {
+        "query": "Why does Oxfam and Credit Suisse believe their findings are being doubted?",
+        "answer": "Oxfam's claims have however been questioned on the basis of the methodology used: by using net wealth (adding up assets and subtracting debts), the Oxfam report, for instance, finds that there are mor"
+      },
+      {
+        "query": "When was Kenya Electricity Generating Company established?",
+        "answer": "The state-owned Kenya Electricity Generating Company (KenGen), established in 1997 under the name of Kenya Power Company, handles the generation of electricity, while Kenya Power handles the electrici"
+      },
+      {
+        "query": "After the Peterloo massacre what poet wrote The Massacre of Anarchy?",
+        "answer": "Following the Peterloo massacre of 1819, poet Percy Shelley wrote the political poem The Mask of Anarchy later that year, that begins with the images of what he thought to be the unjust forms of autho"
+      }
+    ],
+    "citations": {
+      "num_cases": 8,
+      "citation_precision": 0.1562,
+      "citation_recall": 0.375,
+      "claim_support_rate": 0.375,
+      "unsupported_claim_rate": 0.625,
+      "dangling_markers": 0.0,
+      "failed_cases": [
+        {
+          "claim_id": "CIT-03",
+          "query": "How are breaches escalated?",
+          "reason": "no citation supports the claim"
+        },
+        {
+          "claim_id": "CIT-05",
+          "query": "What leave benefits do employees receive?",
+          "reason": "no citation supports the claim"
+        },
+        {
+          "claim_id": "CIT-06",
+          "query": "What is the company pet policy?",
+          "reason": "no citation supports the claim"
+        },
+        {
+          "claim_id": "CIT-07",
+          "query": "How is revenue forecast distributed?",
+          "reason": "no citation supports the claim"
+        },
+        {
+          "claim_id": "CIT-08",
+          "query": "Who approved the office renovation?",
+          "reason": "no citation supports the claim"
+        }
+      ]
+    },
+    "abstention": {
+      "num_cases": 10,
+      "num_answerable": 5,
+      "num_unanswerable": 5,
+      "abstention_accuracy": 0.5,
+      "false_abstention_rate": 0.0,
+      "false_answer_rate": 0.5,
+      "unsupported_claim_rate": 0.5,
+      "failed_cases": [
+        {
+          "query": "What is the office coffee machine inventory and restocking schedule?",
+          "expected": "abstain",
+          "actual": "answer"
+        },
+        {
+          "query": "Who won the company ping pong tournament last summer?",
+          "expected": "abstain",
+          "actual": "answer"
+        },
+        {
+          "query": "What is the reimbursement policy for employee bicycle commuting?",
+          "expected": "abstain",
+          "actual": "answer"
+        },
+        {
+          "query": "Which airline lounge credit do employees receive with business travel?",
+          "expected": "abstain",
+          "actual": "answer"
+        },
+        {
+          "query": "What is the naming convention for internal database schemas?",
+          "expected": "abstain",
+          "actual": "answer"
+        }
+      ]
+    }
+  },
+  "system": {
+    "total_calls": 153,
+    "successful_calls": 153,
+    "error_count": 0,
+    "timeout_count": 0,
+    "tool_success_rate": 1.0,
+    "error_rate": 0.0,
+    "timeout_rate": 0.0,
+    "p50_latency_ms": 220.65,
+    "p95_latency_ms": 443.3,
+    "p99_latency_ms": 505.31,
+    "throughput_rps": 3.65,
+    "peak_memory_mb": 1620.86,
+    "edge_cases_passed": 2,
+    "edge_cases_total": 2,
+    "failures": [],
+    "indexing_throughput_docs_per_min": 820.99
+  }
+}

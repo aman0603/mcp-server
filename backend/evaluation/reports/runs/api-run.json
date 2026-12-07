@@ -1,0 +1,304 @@
+{
+  "timestamp": "2026-12-07T18:08:03.414498+00:00",
+  "label": "api-run",
+  "config": {
+    "embedding_provider": "sentence-transformers",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "chunk_size": 800,
+    "chunk_overlap": 120,
+    "retrieval_mode": "hybrid",
+    "vector_weight": 0.65,
+    "bm25_weight": 0.35,
+    "rrf_k": 60,
+    "reranker": "none",
+    "top_k": 3,
+    "duplicate_threshold": 0.92,
+    "abstention_min_overlap": 0.0,
+    "min_cluster_size": 2,
+    "seed": 20240101,
+    "llm_provider": "none",
+    "openai_model": "gpt-4o-mini",
+    "dataset_version": "1.1.0"
+  },
+  "notes": "",
+  "retrieval": {
+    "k": 3,
+    "strategies": {
+      "keyword": {
+        "mode": "keyword",
+        "k": 3,
+        "num_cases": 8,
+        "precision_at_k": 0.4583,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.6125,
+        "mrr": 1.0,
+        "ndcg_at_k": 0.99,
+        "hit_rate_at_k": 1.0,
+        "failed_queries": []
+      },
+      "semantic": {
+        "mode": "semantic",
+        "k": 3,
+        "num_cases": 8,
+        "precision_at_k": 0.375,
+        "recall_at_k": 0.875,
+        "f1_at_k": 0.5125,
+        "mrr": 1.0,
+        "ndcg_at_k": 0.8932,
+        "hit_rate_at_k": 1.0,
+        "failed_queries": []
+      },
+      "hybrid": {
+        "mode": "hybrid",
+        "k": 3,
+        "num_cases": 8,
+        "precision_at_k": 0.4583,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.6125,
+        "mrr": 1.0,
+        "ndcg_at_k": 0.99,
+        "hit_rate_at_k": 1.0,
+        "failed_queries": []
+      }
+    },
+    "reranked": {
+      "num_cases": 8,
+      "mode": "hybrid",
+      "reranker": "none",
+      "precision_at_k": 0.4583,
+      "recall_at_k": 1.0,
+      "f1_at_k": 0.6125,
+      "mrr": 1.0,
+      "ndcg_at_k": 0.99,
+      "hit_rate_at_k": 1.0
+    }
+  },
+  "nlp": {
+    "similarity": {
+      "spearman_correlation": 0.7186,
+      "pearson_correlation": 0.9114,
+      "ndcg_at_k": 0.9835,
+      "precision_at_k": 1.0,
+      "num_pairs": 8.0
+    },
+    "classification": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "labels": [
+        "Financial",
+        "Human Resources",
+        "Legal & Contracts",
+        "Policy & Compliance",
+        "Security",
+        "Technical & Engineering"
+      ],
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "per_class": {
+        "Financial": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "Human Resources": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "Legal & Contracts": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "Policy & Compliance": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "Security": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "Technical & Engineering": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        }
+      }
+    },
+    "clustering": {
+      "silhouette_score": 0.1023,
+      "davies_bouldin_index": 1.4947,
+      "adjusted_rand_index": 0.4211,
+      "normalized_mutual_info": 0.819,
+      "noise_ratio": 0.1667,
+      "num_clusters": 3.0
+    },
+    "duplicates": {
+      "num_cases": 10,
+      "pair_precision": 0.3636,
+      "pair_recall": 0.8,
+      "pair_f1": 0.5,
+      "relation_accuracy": 0.9,
+      "exact_match_recall": 1.0,
+      "true_positives": 4.0,
+      "false_positives": 7.0,
+      "false_negatives": 1.0,
+      "threshold": 0.92,
+      "failed_pairs": [
+        {
+          "pair": "DUP-04|DUP-05",
+          "expected": "near",
+          "predicted": "none"
+        }
+      ]
+    }
+  },
+  "rag": {
+    "num_cases": 5,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0,
+    "context_precision": 0.3333,
+    "context_recall": 1.0,
+    "citation_accuracy": 1.0,
+    "hallucination_rate": 0.0,
+    "failed_cases": [],
+    "citations": {
+      "num_cases": 8,
+      "citation_precision": 0.5,
+      "citation_recall": 0.625,
+      "claim_support_rate": 0.75,
+      "unsupported_claim_rate": 0.25,
+      "dangling_markers": 0.0,
+      "failed_cases": [
+        {
+          "claim_id": "CIT-06",
+          "query": "What is the company pet policy?",
+          "reason": "no citation supports the claim"
+        },
+        {
+          "claim_id": "CIT-08",
+          "query": "Who approved the office renovation?",
+          "reason": "no citation supports the claim"
+        }
+      ]
+    },
+    "abstention": {
+      "num_cases": 10,
+      "num_answerable": 5,
+      "num_unanswerable": 5,
+      "abstention_accuracy": 0.4,
+      "false_abstention_rate": 0.0,
+      "false_answer_rate": 0.5,
+      "unsupported_claim_rate": 0.5,
+      "failed_cases": [
+        {
+          "query": "What encryption is applied to customer PII?",
+          "expected": "answer",
+          "actual": "answer"
+        },
+        {
+          "query": "What is the office coffee machine inventory and restocking schedule?",
+          "expected": "abstain",
+          "actual": "answer"
+        },
+        {
+          "query": "Who won the company ping pong tournament last summer?",
+          "expected": "abstain",
+          "actual": "answer"
+        },
+        {
+          "query": "What is the reimbursement policy for employee bicycle commuting?",
+          "expected": "abstain",
+          "actual": "answer"
+        },
+        {
+          "query": "Which airline lounge credit do employees receive with business travel?",
+          "expected": "abstain",
+          "actual": "answer"
+        },
+        {
+          "query": "What is the naming convention for internal database schemas?",
+          "expected": "abstain",
+          "actual": "answer"
+        }
+      ]
+    }
+  },
+  "system": {
+    "total_calls": 11,
+    "successful_calls": 11,
+    "error_count": 0,
+    "timeout_count": 0,
+    "tool_success_rate": 1.0,
+    "error_rate": 0.0,
+    "timeout_rate": 0.0,
+    "p50_latency_ms": 10.77,
+    "p95_latency_ms": 11.62,
+    "p99_latency_ms": 11.94,
+    "throughput_rps": 111.22,
+    "peak_memory_mb": 1247.54,
+    "edge_cases_passed": 2,
+    "edge_cases_total": 2,
+    "failures": [],
+    "indexing_throughput_docs_per_min": 390.25
+  }
+}

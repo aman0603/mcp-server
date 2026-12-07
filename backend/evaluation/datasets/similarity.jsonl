@@ -1,0 +1,8 @@
+{"doc_a_id": "DOC-01", "doc_b_id": "DOC-02", "human_score": 0.85}
+{"doc_a_id": "DOC-03", "doc_b_id": "DOC-04", "human_score": 0.80}
+{"doc_a_id": "DOC-05", "doc_b_id": "DOC-06", "human_score": 0.82}
+{"doc_a_id": "DOC-07", "doc_b_id": "DOC-08", "human_score": 0.84}
+{"doc_a_id": "DOC-09", "doc_b_id": "DOC-10", "human_score": 0.78}
+{"doc_a_id": "DOC-11", "doc_b_id": "DOC-12", "human_score": 0.80}
+{"doc_a_id": "DOC-02", "doc_b_id": "DOC-07", "human_score": 0.15}
+{"doc_a_id": "DOC-05", "doc_b_id": "DOC-09", "human_score": 0.10}

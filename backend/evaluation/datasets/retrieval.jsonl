@@ -1,0 +1,8 @@
+{"query": "What is the company data retention policy for customer records?", "relevant_doc_ids": ["DOC-01", "DOC-02"]}
+{"query": "How is customer PII encrypted under GDPR?", "relevant_doc_ids": ["DOC-02"]}
+{"query": "What are the rules for employee annual and parental leave?", "relevant_doc_ids": ["DOC-05"]}
+{"query": "How are FastAPI, Redis, and Qdrant deployed on Kubernetes?", "relevant_doc_ids": ["DOC-07", "DOC-08"]}
+{"query": "How should a security breach be escalated and contained?", "relevant_doc_ids": ["DOC-04", "DOC-03"]}
+{"query": "What is the Q3 revenue forecast and gross margin?", "relevant_doc_ids": ["DOC-09"]}
+{"query": "What legal terms cover indemnification and liability in an MSA?", "relevant_doc_ids": ["DOC-11"]}
+{"query": "How long are confidential disclosures protected under an NDA?", "relevant_doc_ids": ["DOC-12"]}

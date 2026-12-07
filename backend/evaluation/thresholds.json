@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "description": "Minimum quality bars a benchmark run must meet. These are gates, not recorded results; measured values always come from an executed benchmark run.",
+  "gates": [
+    {
+      "metric": "retrieval.hybrid.ndcg_at_k",
+      "path": ["retrieval", "strategies", "hybrid", "ndcg_at_k"],
+      "value": 0.6,
+      "direction": "gte"
+    },
+    {
+      "metric": "retrieval.hybrid.recall_at_k",
+      "path": ["retrieval", "strategies", "hybrid", "recall_at_k"],
+      "value": 0.7,
+      "direction": "gte"
+    },
+    {
+      "metric": "retrieval.reranked.ndcg_at_k",
+      "path": ["retrieval", "reranked", "ndcg_at_k"],
+      "value": 0.6,
+      "direction": "gte"
+    },
+    {
+      "metric": "nlp.classification.macro_f1",
+      "path": ["nlp", "classification", "macro_f1"],
+      "value": 0.5,
+      "direction": "gte"
+    },
+    {
+      "metric": "nlp.duplicates.pair_f1",
+      "path": ["nlp", "duplicates", "pair_f1"],
+      "value": 0.4,
+      "direction": "gte"
+    },
+    {
+      "metric": "rag.faithfulness",
+      "path": ["rag", "faithfulness"],
+      "value": 0.8,
+      "direction": "gte"
+    },
+    {
+      "metric": "rag.citation_accuracy",
+      "path": ["rag", "citation_accuracy"],
+      "value": 0.8,
+      "direction": "gte"
+    },
+    {
+      "metric": "rag.abstention.abstention_accuracy",
+      "path": ["rag", "abstention", "abstention_accuracy"],
+      "value": 0.5,
+      "direction": "gte"
+    },
+    {
+      "metric": "system.tool_success_rate",
+      "path": ["system", "tool_success_rate"],
+      "value": 1.0,
+      "direction": "gte"
+    }
+  ]
+}

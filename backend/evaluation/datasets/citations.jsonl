@@ -1,0 +1,8 @@
+{"claim_id": "CIT-01", "query": "What encryption standard protects customer PII?", "claim": "Customer personal identifiable information must be encrypted at rest using AES-256.", "expected_doc_ids": ["DOC-02"], "supported": true}
+{"claim_id": "CIT-02", "query": "How long are customer records retained?", "claim": "Customer records and transaction logs must be retained for 7 years to satisfy regulatory audits.", "expected_doc_ids": ["DOC-01"], "supported": true}
+{"claim_id": "CIT-03", "query": "How are breaches escalated?", "claim": "Suspected data breaches must be escalated to the SOC within 30 minutes.", "expected_doc_ids": ["DOC-04"], "supported": true}
+{"claim_id": "CIT-04", "query": "What invoice approval is needed above 25,000 USD?", "claim": "Software vendor invoices exceeding 25,000 USD require CFO approval.", "expected_doc_ids": ["DOC-10"], "supported": true}
+{"claim_id": "CIT-05", "query": "What leave benefits do employees receive?", "claim": "Full-time employees accrue 20 days of paid annual leave each year.", "expected_doc_ids": ["DOC-05"], "supported": true}
+{"claim_id": "CIT-06", "query": "What is the company pet policy?", "claim": "Every employee receives a company funded pet and 10 sick days per year.", "expected_doc_ids": [], "supported": false}
+{"claim_id": "CIT-07", "query": "How is revenue forecast distributed?", "claim": "The Q3 revenue forecast is 14.2M USD with a 78 percent gross margin.", "expected_doc_ids": ["DOC-09"], "supported": true}
+{"claim_id": "CIT-08", "query": "Who approved the office renovation?", "claim": "The CEO approved a 2 million USD office renovation funded by the marketing budget.", "expected_doc_ids": [], "supported": false}

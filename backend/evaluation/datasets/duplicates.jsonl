@@ -1,0 +1,10 @@
+{"doc_a_id": "DUP-01", "doc_b_id": "DUP-02", "expected_relation": "exact"}
+{"doc_a_id": "DUP-01", "doc_b_id": "DUP-03", "expected_relation": "near"}
+{"doc_a_id": "DUP-04", "doc_b_id": "DUP-05", "expected_relation": "near"}
+{"doc_a_id": "DUP-06", "doc_b_id": "DUP-08", "expected_relation": "near"}
+{"doc_a_id": "DUP-09", "doc_b_id": "DUP-10", "expected_relation": "exact"}
+{"doc_a_id": "DUP-01", "doc_b_id": "DUP-04", "expected_relation": "none"}
+{"doc_a_id": "DUP-01", "doc_b_id": "DUP-06", "expected_relation": "none"}
+{"doc_a_id": "DUP-03", "doc_b_id": "DUP-05", "expected_relation": "none"}
+{"doc_a_id": "DUP-04", "doc_b_id": "DUP-08", "expected_relation": "none"}
+{"doc_a_id": "DUP-07", "doc_b_id": "DUP-09", "expected_relation": "none"}

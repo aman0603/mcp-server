@@ -1,0 +1,32 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: eks-test-postgres
+    environment:
+      POSTGRES_USER: eks
+      POSTGRES_PASSWORD: eks
+      POSTGRES_DB: eks_test
+    ports:
+      - "55432:5432"
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U eks -d eks_test"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    container_name: eks-test-redis
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    ports:
+      - "56379:6379"
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: eks-test-qdrant
+    ports:
+      - "56333:6333"
+    environment:
+      QDRANT__SERVICE__API_KEY: ""

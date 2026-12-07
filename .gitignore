@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+data/
+results/
+*.db
+.env
+
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.DS_Store
+
+# regenerated: python -m backend.evaluation.build_large_dataset
+backend/evaluation/datasets_large/
+# pytest output written by scripts/run_tests.py
+backend/evaluation/reports/pytest_junit.xml
+backend/evaluation/reports/pytest_report.json

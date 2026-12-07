@@ -1,0 +1,10 @@
+{"query": "How long must customer records be retained?", "answerable": true, "expected_doc_ids": ["DOC-01"]}
+{"query": "What encryption is applied to customer PII?", "answerable": true, "expected_doc_ids": ["DOC-02"]}
+{"query": "How many days of annual leave do employees accrue?", "answerable": true, "expected_doc_ids": ["DOC-05"]}
+{"query": "How are FastAPI and Qdrant deployed on Kubernetes?", "answerable": true, "expected_doc_ids": ["DOC-07"]}
+{"query": "What escalation deadline applies to suspected data breaches?", "answerable": true, "expected_doc_ids": ["DOC-04"]}
+{"query": "What is the office coffee machine inventory and restocking schedule?", "answerable": false, "expected_doc_ids": []}
+{"query": "Who won the company ping pong tournament last summer?", "answerable": false, "expected_doc_ids": []}
+{"query": "What is the reimbursement policy for employee bicycle commuting?", "answerable": false, "expected_doc_ids": []}
+{"query": "Which airline lounge credit do employees receive with business travel?", "answerable": false, "expected_doc_ids": []}
+{"query": "What is the naming convention for internal database schemas?", "answerable": false, "expected_doc_ids": []}
